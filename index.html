@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Gomes da Silva | Interactive Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Início"><span class="brand-mark">GG</span><span>GABRIEL GOMES</span></a>
+      <nav class="top-links" aria-label="Links profissionais">
+        <a href="https://github.com/GOMESAI" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/gabriel-gomes-599030142" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://gomesai.github.io/refactored--Data-science-in-healthcare-Project-/" target="_blank" rel="noopener">SIH/SUS Panel ↗</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">CURRÍCULO PROFISSIONAL · PORTFÓLIO</span></div>
+      <h1>Gabriel Gomes<br><span>da Silva.</span></h1>
+      <p class="role" data-i18n="role">Estudante de ADS · Engenharia de Dados em Saúde · Avaliador de IA · Técnico em Enfermagem</p>
+      <p class="intro" data-i18n="intro">Conectando 8+ anos em saúde pública, engenharia de dados reprodutível (Python/SQL/Power BI) e inteligência artificial aplicada para empresas nacionais e internacionais.</p>
+      <div class="hero-actions">
+        <div class="language-switch" role="group" aria-label="Selecionar idioma">
+          <button class="lang active" data-lang="pt" aria-pressed="true">PT-BR</button>
+          <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="button primary" id="download" href="assets/curriculo-pt-br.pdf" download>
+          <span data-i18n="download">Baixar currículo PDF</span><span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Resumo">
+      <article><strong>8+</strong><span data-i18n="years">anos em saúde</span></article>
+      <article><strong>AI</strong><span data-i18n="ai">avaliação e agentes</span></article>
+      <article><strong>46.1k</strong><span data-i18n="data">132/132 meses SIH/SUS</span></article>
+      <article><strong>ADS</strong><span data-i18n="degree">graduação em andamento</span></article>
+    </section>
+
+    <section class="content-grid">
+      <aside class="side-card">
+        <p class="section-kicker" data-i18n="profile">PERFIL</p>
+        <h2 data-i18n="focus">Áreas de atuação</h2>
+        <ul class="focus-list">
+          <li><span class="dot"></span><span data-i18n="f1">Engenharia de dados (Python, Pandas, SQL)</span></li>
+          <li><span class="dot"></span><span data-i18n="f2">SQLite Star Schema & Power BI (DAX / M)</span></li>
+          <li><span class="dot"></span><span data-i18n="f3">Avaliação de modelos de IA por rubricas</span></li>
+          <li><span class="dot"></span><span data-i18n="f4">Agentes em Python (Google ADK & Trello)</span></li>
+          <li><span class="dot"></span><span data-i18n="f5">Automação Harness & testes Pytest (63)</span></li>
+        </ul>
+        <div class="side-divider"></div>
+        <p class="section-kicker" data-i18n="connect">CONECTE-SE</p>
+        <a class="side-link" href="https://github.com/GOMESAI" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a class="side-link" href="https://linkedin.com/in/gabriel-gomes-599030142" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+        <a class="side-link" href="https://gomesai.github.io/refactored--Data-science-in-healthcare-Project-/" target="_blank" rel="noopener">Painel SIH/SUS <span>↗</span></a>
+        <a class="side-link" href="mailto:ggabriel.gabrielgomes1996@gmail.com">E-mail <span>↗</span></a>
+      </aside>
+
+      <section class="viewer-card">
+        <div class="viewer-head">
+          <div><p class="section-kicker" data-i18n="document">DOCUMENTO OFICIAL</p><h2 data-i18n="viewerTitle">Visualização do currículo</h2></div>
+          <span class="pdf-tag">PDF · A4</span>
+        </div>
+        <div class="viewer-toolbar">
+          <span class="file-name" id="fileName">curriculo-pt-br.pdf</span>
+          <a id="openPdf" href="assets/curriculo-pt-br.pdf" target="_blank" rel="noopener" data-i18n="open">Abrir em nova aba ↗</a>
+        </div>
+        <div class="pdf-wrap">
+          <iframe id="pdfViewer" title="Visualizador do currículo em PDF" src="assets/curriculo-pt-br.pdf#toolbar=1&navpanes=0&view=FitH"></iframe>
+        </div>
+        <p class="viewer-note" data-i18n="note">O documento permanece em PDF A4 atualizado. Use os controles do visualizador para ampliar, imprimir ou navegar.</p>
+      </section>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Gabriel Gomes da Silva</span>
+      <span data-i18n="footer">Currículo bilíngue · Documento PDF A4 atualizado</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
