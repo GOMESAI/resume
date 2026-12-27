@@ -1,10 +1,14 @@
-# Gabriel Gomes da Silva — Bilingual Interactive Resume (v2)
+# Gabriel Gomes da Silva — Bilingual Interactive Resume
 
-Static, responsive GitHub Pages portfolio & resume site (`PT-BR` / `EN`) with updated A4 PDFs aligned to **SIH/SUS v4.0 (`132/132` months, SQLite Star Schema, Power BI `bi/`)**, DIO/Itaú Java + AI bootcamp progression, and Python/Trello workflow agent lab.
+Static GitHub Pages resume site (PT-BR / EN) with A4 PDF resumes.
+
+Current content reflects the SIH/SUS Pediatric Observatory v5.7.0: 132/132 monthly DATASUS/SIH-SUS files (2015–2025), ages 0–17, three niches (A: child and adolescent mental health, Montes Claros/MG; B: pediatric scorpionism, Minas Gerais; C: pediatric COVID-19, Minas Gerais), 194 Pytest checks, 7/7 CI gates, 218 SHA-256 artifacts, and <5 small-cell suppression with anti-differencing protection (LGPD/ECA). External validation is in progress. It also includes the DIO Python/Trello agent project delivered on 2026-12-26 (certificate AKGEEWHH).
 
 ## Files
-- `index.html` — bilingual interactive resume interface (`EN` / `PT-BR`)
+- `index.html` — bilingual interactive resume interface (PT-BR / EN)
 - `styles.css` — responsive visual design
 - `script.js` — language switcher and PDF viewer controller
-- `assets/curriculo-pt-br.pdf` — updated Portuguese A4 resume
-- `assets/resume-en.pdf` — updated English A4 resume
+- `assets/curriculo-pt-br.pdf` — Portuguese A4 resume
+- `assets/resume-en.pdf` — English A4 resume
+
+Updated 2026-12-27.
