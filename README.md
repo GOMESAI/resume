@@ -1,1 +1,14 @@
-IyBHYWJyaWVsIEdvbWVzIGRhIFNpbHZhIOKAlCBCaWxpbmd1YWwgSW50ZXJhY3RpdmUgUmVzdW1lCgpTdGF0aWMgR2l0SHViIFBhZ2VzIHJlc3VtZSBzaXRlIChQVC1CUiAvIEVOKSB3aXRoIEE0IFBERiByZXN1bWVzLiBGb2N1czogZGF0YSBlbmdpbmVlcmluZyAoaGVhbHRoIGRhdGEgaXMgdGhlIHByb29mIGRvbWFpbiwgbm90IHRoZSBkZXN0aW5hdGlvbikuCgpDdXJyZW50IGNvbnRlbnQgcmVmbGVjdHMgdGhlIFNJSC9TVVMgUGVkaWF0cmljIE9ic2VydmF0b3J5IHY1LjcuMDogMTMyLzEzMiBtb250aGx5IERBVEFTVVMvU0lILVNVUyBmaWxlcyAoMjAxNeKAkzIwMjUpLCBhZ2VzIDDigJMxNywgdGhyZWUgbmljaGVzIChBOiBjaGlsZCBhbmQgYWRvbGVzY2VudCBtZW50YWwgaGVhbHRoLCBNb250ZXMgQ2xhcm9zL01HOyBCOiBwZWRpYXRyaWMgc2NvcnBpb25pc20sIE1pbmFzIEdlcmFpczsgQzogcGVkaWF0cmljIENPVklELTE5LCBNaW5hcyBHZXJhaXMpLCAxOTQgUHl0ZXN0IGNoZWNrcywgNy83IENJIGdhdGVzLCAyMTggU0hBLTI1NiBhcnRpZmFjdHMsIGFuZCA8NSBzbWFsbC1jZWxsIHN1cHByZXNzaW9uIHdpdGggYW50aS1kaWZmZXJlbmNpbmcgcHJvdGVjdGlvbiAoTEdQRC9FQ0EpLiBFeHRlcm5hbCB2YWxpZGF0aW9uIGlzIGluIHByb2dyZXNzLiBJdCBhbHNvIGluY2x1ZGVzIHRoZSBESU8gUHl0aG9uL1RyZWxsbyBhZ2VudCBwcm9qZWN0IGRlbGl2ZXJlZCBvbiAyMDI2LTEyLTI2IChjZXJ0aWZpY2F0ZSBBS0dFRVdISCkuCgojIyBGaWxlcwotIGBpbmRleC5odG1sYCDigJQgYmlsaW5ndWFsIGludGVyYWN0aXZlIHJlc3VtZSBpbnRlcmZhY2UgKFBULUJSIC8gRU4pCi0gYHN0eWxlcy5jc3NgIOKAlCByZXNwb25zaXZlIHZpc3VhbCBkZXNpZ24KLSBgc2NyaXB0LmpzYCDigJQgbGFuZ3VhZ2Ugc3dpdGNoZXIgYW5kIFBERiB2aWV3ZXIgY29udHJvbGxlcgotIGBhc3NldHMvY3VycmljdWxvLXB0LWJyLnBkZmAg4oCUIFBvcnR1Z3Vlc2UgQTQgcmVzdW1lCi0gYGFzc2V0cy9yZXN1bWUtZW4ucGRmYCDigJQgRW5nbGlzaCBBNCByZXN1bWUKClVwZGF0ZWQgMjAyNi0xMi0yNy4K
+# Gabriel Gomes da Silva — Bilingual Interactive Resume
+
+Static GitHub Pages resume site (PT-BR / EN) with A4 PDF resumes. Focus: data engineering (health data is the proof domain, not the destination).
+
+Current content reflects the SIH/SUS Pediatric Observatory v5.7.0: 132/132 monthly DATASUS/SIH-SUS files (2015–2025), ages 0–17, three niches (A: child and adolescent mental health, Montes Claros/MG; B: pediatric scorpionism, Minas Gerais; C: pediatric COVID-19, Minas Gerais), 194 Pytest checks, 7/7 CI gates, 218 SHA-256 artifacts, and <5 small-cell suppression with anti-differencing protection (LGPD/ECA). External validation is in progress. It also includes the DIO Python/Trello agent project delivered on 2026-12-26 (certificate AKGEEWHH).
+
+## Files
+- `index.html` — bilingual interactive resume interface (PT-BR / EN)
+- `styles.css` — responsive visual design
+- `script.js` — language switcher and PDF viewer controller
+- `assets/curriculo-pt-br.pdf` — Portuguese A4 resume
+- `assets/resume-en.pdf` — English A4 resume
+
+Updated 2026-12-27.
