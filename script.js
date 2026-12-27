@@ -55,3 +55,15 @@ document.querySelectorAll(".lang").forEach(btn => btn.addEventListener("click", 
 document.getElementById("year").textContent = new Date().getFullYear();
 const saved = localStorage.getItem("resume-language");
 setLanguage(saved === "en" ? "en" : "pt");
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  document.querySelectorAll(".theme-btn").forEach(btn => {
+    const active = btn.dataset.theme === theme;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+  localStorage.setItem("resume-theme", theme);
+}
+document.querySelectorAll(".theme-btn").forEach(btn => btn.addEventListener("click", () => setTheme(btn.dataset.theme)));
+setTheme(localStorage.getItem("resume-theme") === "neon" ? "neon" : "azul");
