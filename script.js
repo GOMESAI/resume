@@ -30,7 +30,7 @@ const translations = {
     footer: "Bilingual resume · Updated A4 PDF preserved"
   }
 };
-const files = { pt: "assets/curriculo-pt-br.pdf", en: "assets/resume-en.pdf" };
+const files = { pt: "assets/curriculo-pt-br.pdf?v=20261227c", en: "assets/resume-en.pdf?v=20261227c" };
 const names = { pt: "curriculo-pt-br.pdf", en: "resume-en.pdf" };
 function setLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
