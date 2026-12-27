@@ -2,7 +2,7 @@ const translations = {
   pt: {
     eyebrow: "CURRÍCULO PROFISSIONAL · PORTFÓLIO",
     role: "Estudante de ADS · Engenharia de Dados · Avaliação de IA e tradução pt-BR",
-    intro: "Trabalhei mais de 8 anos como técnico de enfermagem no SUS. Hoje estudo ADS e construo pipelines de dados — o observatório SIH/SUS, feito com dados públicos de saúde, mostra esse trabalho na prática.",
+    intro: "Trabalhei por mais de 8 anos como técnico de enfermagem, nas redes pública e privada de saúde, muitas vezes ao mesmo tempo. Hoje sou servidor público efetivo no Hospital Universitário Clemente de Faria (HUCF), em Montes Claros/MG. Estudo ADS e construo pipelines de dados — o Observatório Pediátrico de Internações SIH/SUS, meu principal trabalho ativo, feito com dados públicos de saúde, mostra esse trabalho na prática.",
     download: "Baixar currículo PDF", years: "anos em saúde", ai: "avaliação e agentes",
     data: "testes Pytest · 132/132 meses SIH/SUS", degree: "graduação em andamento",
     profile: "PERFIL", focus: "Áreas de atuação",
@@ -17,7 +17,7 @@ const translations = {
   en: {
     eyebrow: "PROFESSIONAL RESUME · PORTFOLIO",
     role: "ADS Student · Data Engineering · AI Evaluation and pt-BR Translation",
-    intro: "I spent 8+ years as a nursing technician in Brazil's public health system. Now I study systems analysis and build data pipelines — the SIH/SUS observatory, built on public health data, shows that work in practice.",
+    intro: "I worked for over 8 years as a nursing technician, in both public and private healthcare, often at the same time. Today I am a tenured public servant at Hospital Universitário Clemente de Faria (HUCF), in Montes Claros, MG, Brazil. I study systems analysis and build data pipelines — the SIH/SUS Pediatric Hospitalization Observatory, my main active work, built on public health data, shows that work in practice.",
     download: "Download resume PDF", years: "years in healthcare", ai: "AI evaluation & agents",
     data: "Pytest checks · 132/132 SIH/SUS months", degree: "degree in progress",
     profile: "PROFILE", focus: "Areas of focus",
