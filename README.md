@@ -10,5 +10,7 @@ Current content reflects the SIH/SUS Pediatric Observatory v5.7.0: 132/132 month
 - `script.js` — language switcher and PDF viewer controller
 - `assets/curriculo-pt-br.pdf` — Portuguese A4 resume
 - `assets/resume-en.pdf` — English A4 resume
+- `curriculo-pt-br.md` / `resume-en.md` — resume sources (certificates/courses mirror LinkedIn)
+- `genpdf.py` — regenerates both PDFs from the Markdown sources; GitHub Actions runs it on source changes and commits the rebuilt PDFs
 
 Updated 2026-12-27.
