@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 6883 >>
+stream
+BT /F2 19.0 Tf 0.07 0.23 0.36 rg 48 776.0 Td (GABRIEL GOMES DA SILVA) Tj ET
+BT /F2 9.5 Tf 0.07 0.23 0.36 rg 48 763.0 Td (ADS student | Data engineering | AI evaluation and pt-BR translation) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 750.4 Td (Montes Claros, MG, Brazil | ggabriel.gabrielgomes1996@gmail.com) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 737.8 Td (LinkedIn: linkedin.com/in/gabriel-gomes-599030142 | GitHub: github.com/GOMESAI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 725.2 Td (Resume: gomesai.github.io/resume/ | Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Showcase:) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 712.6 Td (github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 694.6 Td (SUMMARY) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 691.6 m 547 691.6 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 675.0 Td (I worked for over 8 years as a nursing technician, in both public and private healthcare, often at the same) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 662.4 Td (time. Today I am a tenured public servant at Hospital Universit\341rio Clemente de Faria \(HUCF\), in Montes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 649.8 Td (Claros, MG, Brazil. I study Systems Analysis and Development and build data pipelines with Python and SQL \227) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 637.2 Td (the SIH/SUS Pediatric Hospitalization Observatory, my main active work, built on public health data, shows) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 624.6 Td (that work in practice. I have also worked remotely evaluating AI and annotating and translating in Brazilian) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 612.0 Td (Portuguese. Looking for a remote internship or role in data engineering. English: A2, improving daily) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 599.4 Td (through lessons.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 581.4 Td (PROJECT) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 578.4 m 547 578.4 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 559.4 Td (SIH/SUS Pediatric Observatory \(v5.7.0, in development, external validation in progress\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 546.8 Td (\225 Public, bilingual \(EN/PT-BR\) data pipeline \(ETL\) of pediatric hospitalizations, ages 0\22617, built from) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 534.2 Td (  132/132 monthly DATASUS/SIH-SUS files, 2015\2262025, with layered data modeling \(Bronze, A/B/C studies and) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 521.6 Td (  SQLite Star Schema\). Three niches: child and adolescent mental health \(Montes Claros/MG\), pediatric) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 509.0 Td (  scorpionism \(Minas Gerais\), pediatric COVID-19 \(Minas Gerais\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 496.4 Td (\225 Privacy: small cells \(<5\) suppressed with anti-differencing protection across tables, charts,) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 483.8 Td (  percentages, rates and exports, following LGPD/ECA. Counts are AIH authorizations, not patients;) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 471.2 Td (  residence vs. occurrence is stated wherever rates appear.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 458.6 Td (\225 Data quality: 194 automated Pytest tests, 7/7 CI/CD gates \(GitHub Actions\), 218 SHA-256 artifacts for) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 446.0 Td (  data lineage. Stack: Python, Pandas, DuckDB, SQL/SQLite, Power BI, HTML/CSS/JavaScript, GitHub Pages.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 433.4 Td (\225 Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Code: github.com/GOMESAI/sihsus-pediatric-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 420.8 Td (  observatory) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 405.8 Td (HUCF/Unimontes Study Agent \227 educational PWA \(pre-edital pilot, in development\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 393.2 Td (\225 Study PWA for nursing technicians and nurses, with profession-separated tracks, a guided tour, font-size) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 380.6 Td (  accessibility \(A-/A+\), day/night-shift theming \(PD/PN\) and safe updates that do not interrupt studying.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 368.0 Td (  Independent project, with no official affiliation and no approval guarantee.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 355.4 Td (\225 Public showcase: github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 340.4 Td (Python agent for Trello task automation \(DIO lab, delivered 2026-12-26\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 327.8 Td (\225 Agent built with Google ADK and Gemini that creates, lists and moves Trello cards from natural-language) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 315.2 Td (  requests in Portuguese. DIO certificate AKGEEWHH. Code: github.com/GOMESAI/agente-organizador-tarefas-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 302.6 Td (  trello-dio) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 284.6 Td (REMOTE WORK) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 281.6 m 547 281.6 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 262.6 Td (OneForma \(Centific\) \227 AI annotator/evaluator and pt-BR translator, Oct\226Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 250.0 Td (\225 Audio transcription and audio-quality evaluation \(Project Echo, certified\) and email-response evaluation) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 237.4 Td (  \(Scorpio pt_BR_EMAIL\).) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 222.4 Td (Outlier AI \227 AI model evaluator, Jul\226Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 209.8 Td (\225 Compared and scored model answers in text, audio and video against rubrics, in Brazilian Portuguese) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 197.2 Td (  \(Aether Generalist\). Ended December 2026.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 179.2 Td (HEALTHCARE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 176.2 m 547 176.2 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 157.2 Td (HUCF / Unimontes \227 Nursing technician, urgency and emergency \(current\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 144.6 Td (\225 Direct patient care, clinical records and care protocols in a high-complexity public hospital. Earlier:) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 132.0 Td (  Irmandade Nossa Senhora das Merc\352s \(2018\2262023\) and Hospital Aroldo Tourinho \(2019\2262020\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 114.0 Td (CUSTOMER SERVICE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 111.0 m 547 111.0 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 92.0 Td (VGX Contact Center \227 Telemarketing operator, 2017) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 79.4 Td (\225 Customer service by phone at a contact center.) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 64.4 Td (Nilva's Bar e Restaurante \(Nilva da Costa\) \227 Waiter, Nov 2013\226Feb 2015) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 51.8 Td (\225 Customer service at a bar and restaurant in Montes Claros, MG, Brazil.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3274 >>
+stream
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 782.0 Td (EDUCATION AND CERTIFICATES) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 779.0 m 547 779.0 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 762.4 Td (\225 Systems Analysis and Development \(technologist degree, distance learning\) \227 Unigranrio | Afya. Classes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 749.8 Td (  start February 2027; expected graduation July 2029.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 737.2 Td (\225 Nursing technician qualification \227 Escola T\351cnica de Sa\372de da Unimontes \(2015\2262017\). Surgical) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 724.6 Td (  instrumentation course \(Unimontes\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 712.0 Td (\225 Sovrano AI certificates \(Dec 2026\): AI Agents: The Future of Work; Spot AI Writing; Evaluating AI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 699.4 Td (  Answers; AI Training and Evaluation: The Basics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 686.8 Td (\225 DIO certificates: Criando um Agente para Automatizar um Fluxo de Trabalho em Python \(AKGEEWHH, Dec) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 674.2 Td (  2026\); DIO Agent: Nunca Mais Estude Sozinho \(Dec 2026\); Introdu\347\343o \340 Engenharia de Prompts \(Dec 2026\);) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 661.6 Td (  Potencializando Sua Jornada com Intelig\352ncia Artificial e Agentes \(Dec 2026\); Potencializando Seus) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 649.0 Td (  Estudos e Carreira com IA \227 Chatbots, Copilotos e Agentes \(Dec 2026, 2 hours\); Fundamentos da IA) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 636.4 Td (  Moderna: Machine Learning, LLMs, IA Generativa e Agentes \(RARJAT92, Nov 2026, 2 hours\); Boas-vindas ao) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 623.8 Td (  Bootcamp Ita\372 \227 Java com Intelig\352ncia Artificial \(Nov 2026, 1 hour\). Ita\372 Java + AI bootcamp in) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 611.2 Td (  progress.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 598.6 Td (\225 OneForma certificate: Project Echo \226 Audio Quality Evaluation Certification \(Nov 2026\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 586.0 Td (\225 Outlier certificate: Aether Generalist \(Jul 2026\). Outlier EDU courses: Intro to Prompt Engineering;) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 573.4 Td (  Intro to Rubrics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 560.8 Td (\225 Fiocruz certificate: Atualiza\347\343o em Sa\372de Mental, \301lcool e Outras Drogas \(Nov 2017\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 542.8 Td (SKILLS) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 539.8 m 547 539.8 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 523.2 Td (Data engineering: ETL pipelines, data quality, data modeling, automated tests, CI/CD \(GitHub Actions\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 510.6 Td (Python, Pandas, SQL, DuckDB, SQLite, Pytest, Git/GitHub, Power BI, Excel, Java \(in progress\). AI answer) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 498.0 Td (evaluation with rubrics, annotation, transcription, pt-BR translation. DATASUS/SIH-SUS, ICD-10, clinical) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 485.4 Td (documentation. Portuguese: native. English: A2, improving daily through lessons.) Tj ET
+BT /F3 8.5 Tf 0.07 0.23 0.36 rg 48 473.4 Td (Updated January 1, 2027.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+9 0 obj
+<< /Title (Gabriel Gomes da Silva) >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000007248 00000 n 
+0000007394 00000 n 
+0000010720 00000 n 
+0000010866 00000 n 
+0000010929 00000 n 
+0000010982 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R /Info 9 0 R >>
+startxref
+11032
+%%EOF

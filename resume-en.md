@@ -3,7 +3,7 @@
 **ADS student | Data engineering | AI evaluation and pt-BR translation**
 Montes Claros, MG, Brazil | ggabriel.gabrielgomes1996@gmail.com
 LinkedIn: linkedin.com/in/gabriel-gomes-599030142 | GitHub: github.com/GOMESAI
-Resume: gomesai.github.io/resume/ | Panel: gomesai.github.io/sihsus-pediatric-observatory/
+Resume: gomesai.github.io/resume/ | Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Showcase: github.com/GOMESAI/hucf-unimontes-study-agent-showcase
 
 ## SUMMARY
 
@@ -17,6 +17,11 @@ I worked for over 8 years as a nursing technician, in both public and private he
 - Privacy: small cells (<5) suppressed with anti-differencing protection across tables, charts, percentages, rates and exports, following LGPD/ECA. Counts are AIH authorizations, not patients; residence vs. occurrence is stated wherever rates appear.
 - Data quality: 194 automated Pytest tests, 7/7 CI/CD gates (GitHub Actions), 218 SHA-256 artifacts for data lineage. Stack: Python, Pandas, DuckDB, SQL/SQLite, Power BI, HTML/CSS/JavaScript, GitHub Pages.
 - Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Code: github.com/GOMESAI/sihsus-pediatric-observatory
+
+### HUCF/Unimontes Study Agent — educational PWA (pre-edital pilot, in development)
+
+- Study PWA for nursing technicians and nurses, with profession-separated tracks, a guided tour, font-size accessibility (A-/A+), day/night-shift theming (PD/PN) and safe updates that do not interrupt studying. Independent project, with no official affiliation and no approval guarantee.
+- Public showcase: github.com/GOMESAI/hucf-unimontes-study-agent-showcase
 
 ### Python agent for Trello task automation (DIO lab, delivered 2026-12-26)
 
@@ -62,4 +67,4 @@ I worked for over 8 years as a nursing technician, in both public and private he
 
 Data engineering: ETL pipelines, data quality, data modeling, automated tests, CI/CD (GitHub Actions). Python, Pandas, SQL, DuckDB, SQLite, Pytest, Git/GitHub, Power BI, Excel, Java (in progress). AI answer evaluation with rubrics, annotation, transcription, pt-BR translation. DATASUS/SIH-SUS, ICD-10, clinical documentation. Portuguese: native. English: A2, improving daily through lessons.
 
-*Updated December 27, 2026.*
+*Updated January 1, 2027.*

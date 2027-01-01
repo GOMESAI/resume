@@ -9,7 +9,7 @@ const translations = {
     f1: "Engenharia de dados: pipelines ETL (Python, Pandas, SQL)", f2: "SQLite Star Schema & Power BI (DAX / M)",
     f3: "Avaliação de modelos de IA por rubricas", f4: "Agentes em Python (Google ADK & Trello)",
     f5: "Qualidade de dados: 194 testes automatizados, CI/CD 7/7", f6: "Privacidade: supressão de células <5 anti-diferenciação (LGPD/ECA)",
-    connect: "CONECTE-SE", document: "DOCUMENTO OFICIAL",
+    connect: "CONECTE-SE", showcase: "Vitrine HUCF", document: "DOCUMENTO OFICIAL",
     viewerTitle: "Visualização do currículo", open: "Abrir em nova aba ↗",
     note: "O documento permanece em PDF A4 atualizado. Use os controles do visualizador para ampliar, imprimir ou navegar.",
     footer: "Currículo bilíngue · Documento PDF A4 atualizado"
@@ -24,13 +24,13 @@ const translations = {
     f1: "Data engineering: ETL pipelines (Python, Pandas, SQL)", f2: "SQLite Star Schema & Power BI (DAX / M)",
     f3: "Rubric-based AI model evaluation", f4: "Python AI agents (Google ADK & Trello)",
     f5: "Data quality: 194 automated tests, CI/CD 7/7", f6: "Privacy: <5 small-cell suppression, anti-differencing (LGPD/ECA)",
-    connect: "CONNECT", document: "OFFICIAL DOCUMENT",
+    connect: "CONNECT", showcase: "HUCF Showcase", document: "OFFICIAL DOCUMENT",
     viewerTitle: "Resume preview", open: "Open in new tab ↗",
     note: "The document remains an updated A4 PDF. Use the viewer controls to zoom, print, or navigate.",
     footer: "Bilingual resume · Updated A4 PDF preserved"
   }
 };
-const files = { pt: "assets/curriculo-pt-br.pdf?v=20261227c", en: "assets/resume-en.pdf?v=20261227c" };
+const files = { pt: "assets/curriculo-pt-br.pdf?v=20270101", en: "assets/resume-en.pdf?v=20270101" };
 const names = { pt: "curriculo-pt-br.pdf", en: "resume-en.pdf" };
 function setLanguage(lang) {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";

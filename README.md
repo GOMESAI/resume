@@ -12,5 +12,8 @@ Current content reflects the SIH/SUS Pediatric Observatory v5.7.0: 132/132 month
 - `assets/resume-en.pdf` — English A4 resume
 - `curriculo-pt-br.md` / `resume-en.md` — resume sources (certificates/courses mirror LinkedIn)
 - `genpdf.py` — regenerates both PDFs from the Markdown sources; GitHub Actions runs it on source changes and commits the rebuilt PDFs
+- `curriculo-pt-br.pdf` / `resume-en.pdf` — root copies of the A4 resumes for direct attachment
 
-Updated 2026-12-27.
+It also links only the public showcase of the HUCF/Unimontes Study Agent educational PWA (pre-edital pilot, independent project): https://github.com/GOMESAI/hucf-unimontes-study-agent-showcase
+
+Updated 2027-01-01.

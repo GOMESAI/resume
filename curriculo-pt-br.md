@@ -3,7 +3,7 @@
 **Estudante de ADS | Engenharia de dados | Avaliação de IA e tradução pt-BR**
 Montes Claros, MG, Brasil | ggabriel.gabrielgomes1996@gmail.com
 LinkedIn: linkedin.com/in/gabriel-gomes-599030142 | GitHub: github.com/GOMESAI
-Currículo: gomesai.github.io/resume/ | Painel: gomesai.github.io/sihsus-pediatric-observatory/
+Currículo: gomesai.github.io/resume/ | Painel: gomesai.github.io/sihsus-pediatric-observatory/ | Vitrine: github.com/GOMESAI/hucf-unimontes-study-agent-showcase
 
 ## RESUMO
 
@@ -17,6 +17,11 @@ Trabalhei por mais de 8 anos como técnico de enfermagem, nas redes pública e p
 - Privacidade: células pequenas (<5) suprimidas com proteção anti-diferenciação em tabelas, gráficos, percentuais, taxas e exportações, conforme LGPD/ECA. As contagens são autorizações de internação (AIH), não pacientes; residência versus ocorrência é indicada onde há taxas.
 - Qualidade de dados: 194 testes automatizados em Pytest, 7/7 gates de CI/CD (GitHub Actions) e 218 artefatos SHA-256 de linhagem dos dados. Stack: Python, Pandas, DuckDB, SQL/SQLite, Power BI, HTML/CSS/JavaScript, GitHub Pages.
 - Painel: gomesai.github.io/sihsus-pediatric-observatory/ | Código: github.com/GOMESAI/sihsus-pediatric-observatory
+
+### Agente de Estudos HUCF/Unimontes — PWA educacional (piloto pré-edital, em desenvolvimento)
+
+- PWA de estudos para técnicos de enfermagem e enfermeiros, com trilhas separadas por profissão, tour guiado, acessibilidade de tamanho de letra (A-/A+), tema por plantão diurno/noturno (PD/PN) e atualização segura sem interromper o estudo. Projeto independente, sem afiliação oficial e sem garantia de aprovação.
+- Vitrine pública: github.com/GOMESAI/hucf-unimontes-study-agent-showcase
 
 ### Agente Python para automação de tarefas no Trello (lab DIO, entregue em 26/12/2026)
 
@@ -62,4 +67,4 @@ Trabalhei por mais de 8 anos como técnico de enfermagem, nas redes pública e p
 
 Engenharia de dados: pipelines ETL, qualidade de dados, modelagem de dados, testes automatizados, CI/CD (GitHub Actions). Python, Pandas, SQL, DuckDB, SQLite, Pytest, Git/GitHub, Power BI, Excel, Java (em andamento). Avaliação de respostas de IA com rubricas, anotação, transcrição, tradução pt-BR. DATASUS/SIH-SUS, CID-10, documentação clínica. Português nativo. Inglês A2, em evolução contínua, com aulas diárias.
 
-*Atualizado em 27 de dezembro de 2026.*
+*Atualizado em 1º de janeiro de 2027.*

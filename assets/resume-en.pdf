@@ -1,99 +1,136 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Length 6883 >>
+stream
+BT /F2 19.0 Tf 0.07 0.23 0.36 rg 48 776.0 Td (GABRIEL GOMES DA SILVA) Tj ET
+BT /F2 9.5 Tf 0.07 0.23 0.36 rg 48 763.0 Td (ADS student | Data engineering | AI evaluation and pt-BR translation) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 750.4 Td (Montes Claros, MG, Brazil | ggabriel.gabrielgomes1996@gmail.com) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 737.8 Td (LinkedIn: linkedin.com/in/gabriel-gomes-599030142 | GitHub: github.com/GOMESAI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 725.2 Td (Resume: gomesai.github.io/resume/ | Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Showcase:) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 712.6 Td (github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 694.6 Td (SUMMARY) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 691.6 m 547 691.6 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 675.0 Td (I worked for over 8 years as a nursing technician, in both public and private healthcare, often at the same) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 662.4 Td (time. Today I am a tenured public servant at Hospital Universit\341rio Clemente de Faria \(HUCF\), in Montes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 649.8 Td (Claros, MG, Brazil. I study Systems Analysis and Development and build data pipelines with Python and SQL \227) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 637.2 Td (the SIH/SUS Pediatric Hospitalization Observatory, my main active work, built on public health data, shows) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 624.6 Td (that work in practice. I have also worked remotely evaluating AI and annotating and translating in Brazilian) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 612.0 Td (Portuguese. Looking for a remote internship or role in data engineering. English: A2, improving daily) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 599.4 Td (through lessons.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 581.4 Td (PROJECT) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 578.4 m 547 578.4 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 559.4 Td (SIH/SUS Pediatric Observatory \(v5.7.0, in development, external validation in progress\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 546.8 Td (\225 Public, bilingual \(EN/PT-BR\) data pipeline \(ETL\) of pediatric hospitalizations, ages 0\22617, built from) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 534.2 Td (  132/132 monthly DATASUS/SIH-SUS files, 2015\2262025, with layered data modeling \(Bronze, A/B/C studies and) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 521.6 Td (  SQLite Star Schema\). Three niches: child and adolescent mental health \(Montes Claros/MG\), pediatric) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 509.0 Td (  scorpionism \(Minas Gerais\), pediatric COVID-19 \(Minas Gerais\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 496.4 Td (\225 Privacy: small cells \(<5\) suppressed with anti-differencing protection across tables, charts,) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 483.8 Td (  percentages, rates and exports, following LGPD/ECA. Counts are AIH authorizations, not patients;) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 471.2 Td (  residence vs. occurrence is stated wherever rates appear.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 458.6 Td (\225 Data quality: 194 automated Pytest tests, 7/7 CI/CD gates \(GitHub Actions\), 218 SHA-256 artifacts for) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 446.0 Td (  data lineage. Stack: Python, Pandas, DuckDB, SQL/SQLite, Power BI, HTML/CSS/JavaScript, GitHub Pages.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 433.4 Td (\225 Panel: gomesai.github.io/sihsus-pediatric-observatory/ | Code: github.com/GOMESAI/sihsus-pediatric-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 420.8 Td (  observatory) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 405.8 Td (HUCF/Unimontes Study Agent \227 educational PWA \(pre-edital pilot, in development\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 393.2 Td (\225 Study PWA for nursing technicians and nurses, with profession-separated tracks, a guided tour, font-size) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 380.6 Td (  accessibility \(A-/A+\), day/night-shift theming \(PD/PN\) and safe updates that do not interrupt studying.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 368.0 Td (  Independent project, with no official affiliation and no approval guarantee.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 355.4 Td (\225 Public showcase: github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 340.4 Td (Python agent for Trello task automation \(DIO lab, delivered 2026-12-26\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 327.8 Td (\225 Agent built with Google ADK and Gemini that creates, lists and moves Trello cards from natural-language) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 315.2 Td (  requests in Portuguese. DIO certificate AKGEEWHH. Code: github.com/GOMESAI/agente-organizador-tarefas-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 302.6 Td (  trello-dio) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 284.6 Td (REMOTE WORK) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 281.6 m 547 281.6 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 262.6 Td (OneForma \(Centific\) \227 AI annotator/evaluator and pt-BR translator, Oct\226Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 250.0 Td (\225 Audio transcription and audio-quality evaluation \(Project Echo, certified\) and email-response evaluation) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 237.4 Td (  \(Scorpio pt_BR_EMAIL\).) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 222.4 Td (Outlier AI \227 AI model evaluator, Jul\226Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 209.8 Td (\225 Compared and scored model answers in text, audio and video against rubrics, in Brazilian Portuguese) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 197.2 Td (  \(Aether Generalist\). Ended December 2026.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 179.2 Td (HEALTHCARE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 176.2 m 547 176.2 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 157.2 Td (HUCF / Unimontes \227 Nursing technician, urgency and emergency \(current\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 144.6 Td (\225 Direct patient care, clinical records and care protocols in a high-complexity public hospital. Earlier:) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 132.0 Td (  Irmandade Nossa Senhora das Merc\352s \(2018\2262023\) and Hospital Aroldo Tourinho \(2019\2262020\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 114.0 Td (CUSTOMER SERVICE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 111.0 m 547 111.0 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 92.0 Td (VGX Contact Center \227 Telemarketing operator, 2017) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 79.4 Td (\225 Customer service by phone at a contact center.) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 64.4 Td (Nilva's Bar e Restaurante \(Nilva da Costa\) \227 Waiter, Nov 2013\226Feb 2015) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 51.8 Td (\225 Customer service at a bar and restaurant in Montes Claros, MG, Brazil.) Tj ET
+endstream
 endobj
 5 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
 endobj
 6 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 3274 >>
+stream
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 782.0 Td (EDUCATION AND CERTIFICATES) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 779.0 m 547 779.0 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 762.4 Td (\225 Systems Analysis and Development \(technologist degree, distance learning\) \227 Unigranrio | Afya. Classes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 749.8 Td (  start February 2027; expected graduation July 2029.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 737.2 Td (\225 Nursing technician qualification \227 Escola T\351cnica de Sa\372de da Unimontes \(2015\2262017\). Surgical) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 724.6 Td (  instrumentation course \(Unimontes\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 712.0 Td (\225 Sovrano AI certificates \(Dec 2026\): AI Agents: The Future of Work; Spot AI Writing; Evaluating AI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 699.4 Td (  Answers; AI Training and Evaluation: The Basics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 686.8 Td (\225 DIO certificates: Criando um Agente para Automatizar um Fluxo de Trabalho em Python \(AKGEEWHH, Dec) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 674.2 Td (  2026\); DIO Agent: Nunca Mais Estude Sozinho \(Dec 2026\); Introdu\347\343o \340 Engenharia de Prompts \(Dec 2026\);) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 661.6 Td (  Potencializando Sua Jornada com Intelig\352ncia Artificial e Agentes \(Dec 2026\); Potencializando Seus) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 649.0 Td (  Estudos e Carreira com IA \227 Chatbots, Copilotos e Agentes \(Dec 2026, 2 hours\); Fundamentos da IA) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 636.4 Td (  Moderna: Machine Learning, LLMs, IA Generativa e Agentes \(RARJAT92, Nov 2026, 2 hours\); Boas-vindas ao) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 623.8 Td (  Bootcamp Ita\372 \227 Java com Intelig\352ncia Artificial \(Nov 2026, 1 hour\). Ita\372 Java + AI bootcamp in) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 611.2 Td (  progress.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 598.6 Td (\225 OneForma certificate: Project Echo \226 Audio Quality Evaluation Certification \(Nov 2026\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 586.0 Td (\225 Outlier certificate: Aether Generalist \(Jul 2026\). Outlier EDU courses: Intro to Prompt Engineering;) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 573.4 Td (  Intro to Rubrics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 560.8 Td (\225 Fiocruz certificate: Atualiza\347\343o em Sa\372de Mental, \301lcool e Outras Drogas \(Nov 2017\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 542.8 Td (SKILLS) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 539.8 m 547 539.8 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 523.2 Td (Data engineering: ETL pipelines, data quality, data modeling, automated tests, CI/CD \(GitHub Actions\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 510.6 Td (Python, Pandas, SQL, DuckDB, SQLite, Pytest, Git/GitHub, Power BI, Excel, Java \(in progress\). AI answer) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 498.0 Td (evaluation with rubrics, annotation, transcription, pt-BR translation. DATASUS/SIH-SUS, ICD-10, clinical) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 485.4 Td (documentation. Portuguese: native. English: A2, improving daily through lessons.) Tj ET
+BT /F3 8.5 Tf 0.07 0.23 0.36 rg 48 473.4 Td (Updated January 1, 2027.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20261227214001+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261227214001+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Gabriel Gomes da Silva) /Trapped /False
->>
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
 endobj
 9 0 obj
-<<
-/Count 2 /Kids [ 5 0 R 6 0 R ] /Type /Pages
->>
+<< /Title (Gabriel Gomes da Silva) >>
 endobj
 10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3034
->>
-stream
-Gau`UD0+E%')nJ0dGKshJWRg^mlh]qJk>=]$RE9`U2"HT@l,,r6Y7S`;Z#MCR?;`6!c-f?DT[u*dV/L=l$g3jifT-@ci+A_U<=uc?[:`.1qb9?maPrs9nV\g:G9@iAY\[<m<5C%Xd8/">-<YTnCV_bDPQ#7a7ig2L.>"@l*f;g;Tfm/e(]_Yd56R`T=g0riVQ)0C"U*=Ns=2m]Y,1VW8FGnkk]`%,u&laks(1*?gr,1#CP:li7c4Y9D"cE0!e#ao+cFo<bSs,+e<3QStu!?oi]Fn-VKS@Y!fS6XmV#?RRJ)eKhR:K$X0Blb;#iN,s&>UcVUn75H/,N'T]=k]\Fkn1.f$R?Gr)XA\&bFku+c>,(aFM-(?F$,H(<Ab*ZtJdqSeo))DjbJW.q%b\oMDV_g1A;!@'&6/an"X5C<U54ZZ@\Y.#m'8[<*'hPf0Wa`B91ccYdk'D.lH4NGjQ-Csq.FKo>g[u?QmcY(%4jWYiYO7eD/ERL\P[_KY<"Q@8m#rpK]42/.N\/X&e=!J@?mSI2#V'kt\QZ==W_N/#eXPsGJa2-b.UJ^+erIkaS"&j@J*.+1SGHQ*M]T+boh"E.iJYWl&Q?C!FP<9d',M6T:@@S^:AY>[Ra'<3N9EPW`!tNq7<6Wf[;!OHd_tWJ8Z&jd_itC7+p,TD15U\H1(@r_bp*h])6!aHi"U2IV.%.R09a%E3V#&(1utH8bUF8]GA&HBCdYg2/$Tq3YV];*U=dr3$:;P_=&Q4ias).u#cOXi3igdo,p[Moa']?O$Vmmm&r^G!X*;6YZ^4_5PF:a`a>2%QVnuu>;]]`>-7mkaTrh%;^?1P_)%lRgSr%,H$U[`@Z/S;5m/DOnUq9>>(=Y2:jdKese/CIf>u`9@-?Q^+fU]g[;;t6oC:F(*/lTD+cj07P;HRc*.9l$c@;4\ogs];p1?hV!BS_>Rb\CYd8t"95DN##B[UG;a48B'BMT7L6d:PnQ5T4`[$t2^Oe,56:glX1kZ$Yn06j)7:Q"J3uCIl%&ntT>q6AZGH@s,poU-l3>8]P<e,P*=-k5jI%1e<ppd,>.NID?]'P['\@(Eh3:9N3cOL(nX0AYP`no<6QA+6:J79DZ9jmH[&VHB-?>P5OiAhe;d\P45X4qT/KP5t1Yt.M&9b.C<tP/]Y7J[+M9ARJ:Cs,SC]o+r5IZg-CipE4;FPI+g7H:?S;$*N32;\n?gJk:"[4X1L6L8i*[$Z6HOQ0pAmAE0IJ]%PGQ"$\2p^#76+Z9pQ[`R?[tpX*7M7'XO-eo@lBr?K83$Vd7iHn8\#N>M'Qfi$.WZ?>H%1pI`Hdebgor;%,&aUE/;mgmpM)m^*?YW^*Ci:q7Bum5"L?f.d*tY2:Yj//,8t2\]s`N9.oi\:fU'8g[o\\)$=\[:b=jE4mPBJIJ'E9[P*kH-BkRG:?IZL5L$RWJ=_c:_4OgZ^JQnDX,$aScKlB._'*a\/D='$k:\RrLsCn<cElAYurRi<0/8)9HZ7940e\U^"`:VIK^bUf8IsGl[#>nFH/kSh_p:_)bH(mB`%35So+*>"Oqmi4&bd'bm!@!71f\cMDT.S4.#r;Il%^!3a8^[L&a:C,RU$>/B%KMi(O1S,'!qm2XbPd\/&>pju*^$OJu1u0.V[2$+)H:QKAGpM'r:J-1)ZG15b.Fg&65Af<5[1?&*_]92`F%3,&;K=GFD`p0eBLV\Lg,8H0(qXTc<,JC@[`,_I4<b$Lf+C6Sq:fU%d5VO656ctp*V#B:622>7e,Gi+)2#r^FSEJb.j[.+GB+B$#=Fm?sm1,cS/U<YWb(]8i">1FD]7b(h;QI`uW.;tr[CLK"2:;5>Wa]5h02k"]*.dg/b[4R+kAIY=55N`;caO&l*7F=Vi9`r%9&DGH^O8[8-al@--bBP?Ui9/9\RBEDGf@A_g;LQg@C_A/$!_F23h3gMg#6=4s-%6!45nj97"ATI/HTHUVZ]?Q/#6m:K_YiANhtm>ZDebj*o8DtD-!V?,2'FYRTEg=defV@eB$u*.lAogKmIN(N6=3rO#O+/tSmV#Wk7lHMo->(M*D$B8]$4i^NLLHGk,lIF"ghf!P]DU]YM4P:Mp%4&+q]+$)CTKDWJo'JBjS&R9H\ZI.uY&JS_)8BV3tdi-"<`^00.,<;e@cu*QZf!Y#4+"W=D!gj5b`[S.pOB;n?n%K>E>D/*D!k=m1*!W[1;'OUJ-<W2'9^kt5^`",4oSd&HmIkkr!jF$-tCSIXl$mJ+pDJnkAQ0C1u?^3d*aGG`Dt_I#kLRu+6P2]Gjq..,r'k79Y$86%8(&i3=2F7(8QR;RZ,F@gm%fVEfH.t4C.4RgfL:)D`SbY>=#]fjeQk'j-T7>L&31UJ%j2`(ar#XV\N7PS8c?fjdp:7<Z2eLOTBrqO`0hN/a,332]'bOMcgS*oM:XEFuVEo=Cp"Zo@%JYE<Y[g:a^Q$2AWl#dbi-]n#`_-Ha/"5/n.MA`]X+ILH@0++`[/P<BY-8Z7*;3NT?G24&G'tu7Sh4qASfc9*FQVS(?5d8F1ZrTZs*:a6WZ6<!$LREG(c%/=!j#J)r4Eq@7^AGf;j/YK?H@"--NX'4<oick0FR4/(cS+)9!/[`<YURkQ*?2;&NuWd`$5Fc;'NrM8X'$n?PLFSF2miLNV7Y4natQK9o2C*U(SFVoQ&JOL&_;lQ0UkRU9TambChtm7`A4NfA?I-Ufs''$A?$K-&XH+Y`4qrWW#dPXK%!p42saWObS,pZ%%X]$)pC@L>/N:)2Wiq@0aH;;`nML>G*S"%P,:!5!cR8&42kt//7.r5ocI5*Hg`:[oF>B"%*%a+]e^;;1ZoL&AKppKo1S`QiIB5p@H9h,Ql6E?Z)KG=&Sd@&aR*-'`*f#i3.0UE_dp7<1k4f+dE=AXDcgM(!eG?7NlXYmcHTcRUS';$YU1G0ekXuNDB%'[p,BGI]UW2Ji9S'rDah%Y';P2\r'SpZ;oEC/5*qu?2(.4dHl^W<f\lJ3C&5V!*!1f&Ec$?*R3[$rkOobWSGsQb+a6?ET*L7m@a=PY:[L:6a63:H_4hbG#8+#c1&~>endstream
-endobj
-11 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1760
->>
-stream
-Gau`S?$G!^&:Mm.Qq+IJ3;rs]H#i[N84hM>kOaHE`E#7+/Q#ZF9i$9:Nasi>-(F8cme1T4/5)GZ>g9r<pu(,O\,WcIi&l_BYn)9`kl^^C)aQN=;0qm1aPX(88$:b:p::gU4ZA<_+8=a$lc!2BgBBMAii)6s)g8m()hD66ThW:A'1,lsMZA.>G$uAt7`2i(P"slj5]SZ6_<<eJN$nC41cpHa,G]gV1VCcS_/m!>cL)Z,I).[AcQ;<DieUeP,t-RLg[2s#*#()Repc+lUW3:>0Hp4^3Z8.FZdAn&)UEln!a9Y0Nbnc@qX*$c$b1XuU?C+##B%RaESIuKc(R"AX;!6:82r%>.ol]03=P/@(1L9AY$g*a1g=utL]sgnjE)OoFWe^*i>I?$'$2"ub`?1m@)*dq$V@j=!kq%mn46e$'VqaB"h6q"/`\9cF+uE_Q^Yuc#eV9D"8[./1IZ@M41Q\q#nC%JYgYc0'j'P<DX\Sg^!X,P5euC!1.F6Netc[a/?=E.3/sq3'Elj0f_.++7M&ajOa.cKplH-kA1>#Tgub`So@pdUKAZ4sfS,`Z$f"V[j->e]>a.*o!8L9+E@BOSm%Jus60r]?-HCUC?A^UPOapsD)3q3+cXJW)RE:--r4$ZWP6D.toc[U=(i,ro"n;R7K`#orZ^"@!bm2?)hT-Rnetau;KstR#o'-UJeJUOm!%sOiRDcOmfPVD9p2j%ZQ;t-)dJ'6mGGepRn/%5B2t@rS_o^X\+SK4d0e7;G\ubFsYTf5qU6R,]b&9\:WH"WH$Bpb]`B>Z9!b_o/*nA^"E%?3T0cGJM]Q@P*,A.7#1u>?u529h3H%&IaAk&'6-K2p&`mO;T[@Y3f.k,L%&#1!A6C\N1%n7P@/.!BRSEZRYj[q[1LrOl/SPYOqoa6Ys"?P!7Y(Yj=M3WqGGb>4E+Sc)F%$DMLg]2EuaUb9--^.MJ_@RI/`q+^O8X\AD8SYOAQ:0O:<B2`E.olpe[N+es5QFGE=Q=A%GtndUEA8LRD-`'i@LR[<0O$<HF#r-5YQNA=21!*H(R.jTGI]%r4P_?n=%V*R*4QUHT7*:=;Osm,3lXc7E%"[Taq[U7<MhgG/$^L]lPIp<[s!4Jlc85@esruJIi9rrD`ofb.k.^D<3Mus],/$6_t4<9"a5SQPNsfu@j+LNc`k.*cAu)G@$I)?7cd*Wj]E/QRmNbhp[eRmbs#>N)SGcSHH2nt5lr"&B<'hgKnNJ1U[fiF#usWG=(c#O3f&%hMto7tfP\PI%I-iFnmqP,8o.%9R#foqV:G'InlFYkI1^oC8tBq)SbjEUNL@k`rq6Fd8m>TS.39sUdgTKNnm4;SJt?=[65Y\Kga$o^Lf>NtP;Td1pd]R^nU>i^95XChc"&k`78)GH6aue3[a\10Fk_oS6T=*mjI>HqGZ1^f;5fnpPj;g1;cp:>C)j.MY.7^)\RtDE<2),a<e*bI6a;&._6o.b3?8OuL+\k)eG#&8L?GE?gQYTK=1!e2>mG!1VcZo@p1\bh#>ARDNJl2U")-i(2MLT&p+LAKEFADrUR33*:ZniC%5iT2?AWNAJF6t2$WG6gZ`L-ZVrq=7XeZ&d@(aW->LgWV3]XsW?P[g=$c=5aAp:T1g#V],^Tm28L*s^u5_`Cnr\PGEXujUYKiEAlBgqoYDf1FHFUcGi+-oG%/5E:b!7n%EapGu:?S/,$M^AAVW%(4('pTs-pb-5FJ-<,K&44u251kP.'Y%B/p'S&We++Q2$Y%.KerPjMkV)H&rcS~>endstream
+<< /Type /Catalog /Pages 8 0 R >>
 endobj
 xref
-0 12
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000650 00000 n 
-0000000854 00000 n 
-0000000922 00000 n 
-0000001211 00000 n 
-0000001276 00000 n 
-0000004402 00000 n 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000007248 00000 n 
+0000007394 00000 n 
+0000010720 00000 n 
+0000010866 00000 n 
+0000010929 00000 n 
+0000010982 00000 n 
 trailer
-<<
-/ID 
-[<be27bf5684e8cc4afee5937ae7c448bc><be27bf5684e8cc4afee5937ae7c448bc>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 12
->>
+<< /Size 11 /Root 10 0 R /Info 9 0 R >>
 startxref
-6254
+11032
 %%EOF

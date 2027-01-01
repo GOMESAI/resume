@@ -1,0 +1,138 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 7203 >>
+stream
+BT /F2 19.0 Tf 0.07 0.23 0.36 rg 48 776.0 Td (GABRIEL GOMES DA SILVA) Tj ET
+BT /F2 9.5 Tf 0.07 0.23 0.36 rg 48 763.0 Td (Estudante de ADS | Engenharia de dados | Avalia\347\343o de IA e tradu\347\343o pt-BR) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 750.4 Td (Montes Claros, MG, Brasil | ggabriel.gabrielgomes1996@gmail.com) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 737.8 Td (LinkedIn: linkedin.com/in/gabriel-gomes-599030142 | GitHub: github.com/GOMESAI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 725.2 Td (Curr\355culo: gomesai.github.io/resume/ | Painel: gomesai.github.io/sihsus-pediatric-observatory/ | Vitrine:) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 712.6 Td (github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 694.6 Td (RESUMO) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 691.6 m 547 691.6 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 675.0 Td (Trabalhei por mais de 8 anos como t\351cnico de enfermagem, nas redes p\372blica e privada de sa\372de, muitas vezes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 662.4 Td (ao mesmo tempo. Hoje sou servidor p\372blico efetivo no Hospital Universit\341rio Clemente de Faria \(HUCF\), em) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 649.8 Td (Montes Claros/MG. Estudo An\341lise e Desenvolvimento de Sistemas e construo pipelines de dados com Python e) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 637.2 Td (SQL \227 o Observat\363rio Pedi\341trico de Interna\347\365es SIH/SUS, meu principal trabalho ativo, feito com dados) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 624.6 Td (p\372blicos de sa\372de, mostra esse trabalho na pr\341tica. Tamb\351m j\341 trabalhei remotamente avaliando IA e anotando) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 612.0 Td (e traduzindo em portugu\352s brasileiro. Busco est\341gio ou vaga remota em engenharia de dados. Ingl\352s A2, em) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 599.4 Td (evolu\347\343o cont\355nua, com aulas di\341rias.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 581.4 Td (PROJETOS) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 578.4 m 547 578.4 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 559.4 Td (SIH/SUS Pediatric Observatory \(v5.7.0, em desenvolvimento, valida\347\343o externa em andamento\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 546.8 Td (\225 Pipeline de dados \(ETL\) p\372blico e bil\355ngue \(EN/PT-BR\) de interna\347\365es pedi\341tricas de 0 a 17 anos, a) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 534.2 Td (  partir de 132/132 arquivos mensais do DATASUS/SIH-SUS, 2015\2262025, com modelagem de dados em camadas) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 521.6 Td (  \(Bronze, estudos A/B/C e SQLite Star Schema\). Tr\352s nichos: sa\372de mental infantojuvenil \(Montes) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 509.0 Td (  Claros/MG\), escorpionismo pedi\341trico \(Minas Gerais\) e COVID-19 pedi\341trica \(Minas Gerais\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 496.4 Td (\225 Privacidade: c\351lulas pequenas \(<5\) suprimidas com prote\347\343o anti-diferencia\347\343o em tabelas, gr\341ficos,) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 483.8 Td (  percentuais, taxas e exporta\347\365es, conforme LGPD/ECA. As contagens s\343o autoriza\347\365es de interna\347\343o \(AIH\),) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 471.2 Td (  n\343o pacientes; resid\352ncia versus ocorr\352ncia \351 indicada onde h\341 taxas.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 458.6 Td (\225 Qualidade de dados: 194 testes automatizados em Pytest, 7/7 gates de CI/CD \(GitHub Actions\) e 218) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 446.0 Td (  artefatos SHA-256 de linhagem dos dados. Stack: Python, Pandas, DuckDB, SQL/SQLite, Power BI,) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 433.4 Td (  HTML/CSS/JavaScript, GitHub Pages.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 420.8 Td (\225 Painel: gomesai.github.io/sihsus-pediatric-observatory/ | C\363digo: github.com/GOMESAI/sihsus-pediatric-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 408.2 Td (  observatory) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 393.2 Td (Agente de Estudos HUCF/Unimontes \227 PWA educacional \(piloto pr\351-edital, em desenvolvimento\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 380.6 Td (\225 PWA de estudos para t\351cnicos de enfermagem e enfermeiros, com trilhas separadas por profiss\343o, tour) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 368.0 Td (  guiado, acessibilidade de tamanho de letra \(A-/A+\), tema por plant\343o diurno/noturno \(PD/PN\) e) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 355.4 Td (  atualiza\347\343o segura sem interromper o estudo. Projeto independente, sem afilia\347\343o oficial e sem garantia) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 342.8 Td (  de aprova\347\343o.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 330.2 Td (\225 Vitrine p\372blica: github.com/GOMESAI/hucf-unimontes-study-agent-showcase) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 315.2 Td (Agente Python para automa\347\343o de tarefas no Trello \(lab DIO, entregue em 26/12/2026\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 302.6 Td (\225 Agente com Google ADK e Gemini que cria, lista e move cards do Trello a partir de pedidos em portugu\352s.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 290.0 Td (  Certificado DIO AKGEEWHH. C\363digo: github.com/GOMESAI/agente-organizador-tarefas-trello-dio) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 272.0 Td (TRABALHO REMOTO) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 269.0 m 547 269.0 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 250.0 Td (OneForma \(Centific\) \227 Anotador/avaliador de IA e tradutor pt-BR, out\226dez/2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 237.4 Td (\225 Transcri\347\343o de \341udio e avalia\347\343o de qualidade de \341udio \(Project Echo, certificado\) e avalia\347\343o de) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 224.8 Td (  respostas de e-mail \(Scorpio pt_BR_EMAIL\).) Tj ET
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 209.8 Td (Outlier AI \227 Avaliador de modelos de IA, jul\226dez/2026) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 197.2 Td (\225 Compara\347\343o e pontua\347\343o de respostas de modelos em texto, \341udio e v\355deo, com rubricas, em portugu\352s) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 184.6 Td (  brasileiro \(Aether Generalist\). Encerrado em dezembro de 2026.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 166.6 Td (SA\332DE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 163.6 m 547 163.6 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 144.6 Td (HUCF / Unimontes \227 T\351cnico de enfermagem, urg\352ncia e emerg\352ncia \(atual\)) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 132.0 Td (\225 Cuidado direto ao paciente, registros cl\355nicos e protocolos assistenciais em hospital p\372blico de alta) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 119.4 Td (  complexidade. Antes: Irmandade Nossa Senhora das Merc\352s \(2018\2262023\) e Hospital Aroldo Tourinho) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 106.8 Td (  \(2019\2262020\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 88.8 Td (ATENDIMENTO AO CLIENTE) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 85.8 m 547 85.8 l S
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 66.8 Td (VGX Contact Center \227 Operador de telemarketing, 2017) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 54.2 Td (\225 Atendimento ao cliente por telefone em central de contato.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3633 >>
+stream
+BT /F2 9.8 Tf 0.07 0.23 0.36 rg 48 785.0 Td (Nilva's Bar e Restaurante \(Nilva da Costa\) \227 Gar\347om, nov/2013\226fev/2015) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 772.4 Td (\225 Atendimento ao cliente em bar e restaurante em Montes Claros/MG.) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 754.4 Td (FORMA\307\303O E CERTIFICADOS) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 751.4 m 547 751.4 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 734.8 Td (\225 An\341lise e Desenvolvimento de Sistemas \(tecn\363logo EAD\) \227 Unigranrio | Afya. Aulas a partir de fevereiro) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 722.2 Td (  de 2027; formatura prevista para julho de 2029.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 709.6 Td (\225 T\351cnico em Enfermagem \227 Escola T\351cnica de Sa\372de da Unimontes \(2015\2262017\). Curso de instrumenta\347\343o) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 697.0 Td (  cir\372rgica \(Unimontes\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 684.4 Td (\225 Certificados Sovrano AI \(dez/2026\): AI Agents: The Future of Work; Spot AI Writing; Evaluating AI) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 671.8 Td (  Answers; AI Training and Evaluation: The Basics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 659.2 Td (\225 Certificados DIO: Criando um Agente para Automatizar um Fluxo de Trabalho em Python \(AKGEEWHH,) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 646.6 Td (  dez/2026\); DIO Agent: Nunca Mais Estude Sozinho \(dez/2026\); Introdu\347\343o \340 Engenharia de Prompts) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 634.0 Td (  \(dez/2026\); Potencializando Sua Jornada com Intelig\352ncia Artificial e Agentes \(dez/2026\);) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 621.4 Td (  Potencializando Seus Estudos e Carreira com IA \227 Chatbots, Copilotos e Agentes \(dez/2026, 2 horas\);) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 608.8 Td (  Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes \(RARJAT92, nov/2026, 2) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 596.2 Td (  horas\); Boas-vindas ao Bootcamp Ita\372 \227 Java com Intelig\352ncia Artificial \(nov/2026, 1 hora\). Bootcamp) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 583.6 Td (  Ita\372 Java + IA em andamento.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 571.0 Td (\225 Certificado OneForma: Project Echo \226 Audio Quality Evaluation Certification \(nov/2026\).) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 558.4 Td (\225 Certificado Outlier: Aether Generalist \(jul/2026\). Cursos Outlier EDU: Intro to Prompt Engineering;) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 545.8 Td (  Intro to Rubrics.) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 533.2 Td (\225 Certificado Fiocruz: Atualiza\347\343o em Sa\372de Mental, \301lcool e Outras Drogas \(nov/2017\).) Tj ET
+BT /F2 11.5 Tf 0.07 0.23 0.36 rg 48 515.2 Td (HABILIDADES) Tj ET
+0.07 0.23 0.36 RG 0.7 w 48 512.2 m 547 512.2 l S
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 495.6 Td (Engenharia de dados: pipelines ETL, qualidade de dados, modelagem de dados, testes automatizados, CI/CD) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 483.0 Td (\(GitHub Actions\). Python, Pandas, SQL, DuckDB, SQLite, Pytest, Git/GitHub, Power BI, Excel, Java \(em) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 470.4 Td (andamento\). Avalia\347\343o de respostas de IA com rubricas, anota\347\343o, transcri\347\343o, tradu\347\343o pt-BR. DATASUS/SIH-) Tj ET
+BT /F1 9.2 Tf 0.07 0.23 0.36 rg 48 457.8 Td (SUS, CID-10, documenta\347\343o cl\355nica. Portugu\352s nativo. Ingl\352s A2, em evolu\347\343o cont\355nua, com aulas di\341rias.) Tj ET
+BT /F3 8.5 Tf 0.07 0.23 0.36 rg 48 445.8 Td (Atualizado em 1\272 de janeiro de 2027.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+9 0 obj
+<< /Title (Gabriel Gomes da Silva) >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000007568 00000 n 
+0000007714 00000 n 
+0000011399 00000 n 
+0000011545 00000 n 
+0000011608 00000 n 
+0000011661 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R /Info 9 0 R >>
+startxref
+11711
+%%EOF
